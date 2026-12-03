@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.munodha.stook/stook-public",
+  "title": "Stook page audit and pillar map",
+  "description": "Free search and AI answer audit for any page, and a free search pillar map for any site.",
+  "websiteUrl": "https://stook.munodha.com/ai/",
+  "version": "1.0.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://stook.munodha.com/mcp" }]
+}

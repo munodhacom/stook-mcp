@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.munodha.stook/stook",
+  "title": "Stook",
+  "description": "AI growth for a business: Google and AI answer numbers, search map, drafts to approve, leads.",
+  "websiteUrl": "https://stook.munodha.com/connect/",
+  "version": "1.0.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://app.stook.munodha.com/mcp" }]
+}
